@@ -1,7 +1,7 @@
 tzdata==2026.6
 fastapi==0.162.5
 pydantic==2.14.3
-uvicorn==0.54.0
+uvicorn==0.55.0
 slowapi==0.1.10
 email-validator==2.3.0
 exchange_calendars==4.13.3
