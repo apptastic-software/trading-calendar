@@ -35,7 +35,7 @@ jobs:
           key-value-pairs: '{"__version__": "\"${{ env.new_version }}\""}'
 
       - name: Commit version update 🔀
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         id: auto-commit-action-bump-version
         with:
             commit_message: Bump version to ${{ env.new_version }}
