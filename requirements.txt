@@ -5,5 +5,5 @@ uvicorn==0.55.0
 slowapi==0.1.10
 email-validator==2.4.0
 exchange_calendars==4.13.4
-holidays==0.109
+holidays==0.111
 pandas==3.1.2
