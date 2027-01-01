@@ -1,5 +1,5 @@
 tzdata==2026.6
-fastapi==0.165.0
+fastapi==0.170.3
 pydantic==2.14.4
 uvicorn==0.55.0
 slowapi==0.1.10
